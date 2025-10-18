@@ -1,0 +1,93 @@
+/* ===== Bishal Chhetri Portfolio CSS ===== */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fb;
+  color: #1e3a5f;
+}
+
+header {
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* Upper-left circular icon */
+.top-left-icon {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.top-left-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 40px 40px 40px; /* extra top padding to avoid icon overlap */
+  gap: 30px;
+}
+
+.photo-section img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-section {
+  max-width: 500px;
+}
+
+.about-section h2 {
+  color: #1e3a5f;
+  margin-bottom: 10px;
+}
+
+.about-section p {
+  background-color: #e8f0fa;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  line-height: 1.6;
+}
+
+footer {
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Responsive layout for mobile */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .photo-section img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .top-left-icon {
+    width: 50px;
+    height: 50px;
+  }
+}
